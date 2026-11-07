@@ -43,7 +43,7 @@ ht-degree: 9%
 
 Saiba como mapear [!UICONTROL Experience Events] no Adobe Experience Platform (AEP).
 
->[!VIDEO](https://video.tv.adobe.com/v/27265?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507394?captions=por_br&learn=on){transcript=true}
 
 ## Recursos adicionais
 

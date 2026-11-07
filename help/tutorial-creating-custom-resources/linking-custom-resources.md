@@ -35,7 +35,7 @@ ht-degree: 7%
 
 Saiba como vincular dois recursos personalizados.
 
->[!VIDEO](https://video.tv.adobe.com/v/27712?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507583?captions=por_br&learn=on){transcript=true}
 
 **Próxima etapa**
 
