@@ -41,7 +41,7 @@ ht-degree: 7%
 
 Saiba como recuperar seu conteúdo criativo de um site e carregá-lo no Designer de email.
 
->[!VIDEO](https://video.tv.adobe.com/v/25926?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507638?captions=por_br&learn=on){transcript=true}
 
 ## Tornar o conteúdo do HTML existente compatível {#making-existing-html-content-compatible}
 

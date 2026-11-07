@@ -35,7 +35,7 @@ ht-degree: 28%
 
 Neste vídeo, criaremos nosso primeiro recurso personalizado chamado clientes.
 
->[!VIDEO](https://video.tv.adobe.com/v/27716?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507575?captions=por_br&learn=on){transcript=true}
 
 **Próxima etapa**
 

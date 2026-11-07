@@ -37,6 +37,6 @@ ht-degree: 0%
 
 Saiba como preencher recursos personalizados com dados de um arquivo do [!DNL CSV] usando um fluxo de trabalho.
 
->[!VIDEO](https://video.tv.adobe.com/v/27714?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507512?captions=por_br&learn=on){transcript=true}
 
 Para obter mais informações sobre como preencher recursos personalizados por meio de um [!DNL API], consulte a documentação: [Interação com recursos personalizados](https://experienceleague.adobe.com/docs/campaign-standard/using/working-with-apis/interacting-with-custom-resources.html?lang=pt-BR).

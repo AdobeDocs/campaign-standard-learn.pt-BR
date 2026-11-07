@@ -35,7 +35,7 @@ ht-degree: 4%
 
 Saiba como configurar uma definição de tela para um recurso personalizado.
 
->[!VIDEO](https://video.tv.adobe.com/v/27713?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507412?captions=por_br&learn=on){transcript=true}
 
 **Próxima etapa**
 
